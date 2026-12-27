@@ -53,4 +53,6 @@ The analysis aims to identify opportunities to improve night delivery efficiency
 
 ## Project Status
 Completed as part of a Data Analyst (Gen AI) build challenge.
+## Dashboard
+![Zippto Dashboard](images/Dashboard.png)
 
