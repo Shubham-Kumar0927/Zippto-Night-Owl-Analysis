@@ -19,7 +19,7 @@ The objective is to identify operational challenges, understand customer behavio
 - **Power Query:** Data cleaning and transformation.
 - **DAX:** Measures and business calculations.
 - **Excel:** Data validation and analysis.
-- **SQL / Notebook:** [Add your actual query or notebook file here.]
+-
 
 ## Dataset
 The project uses multiple datasets, including:
